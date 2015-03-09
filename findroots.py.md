@@ -9,6 +9,7 @@
     --size SIZE = The exact number of bytes the object is using
 
 **Example**:
+
     0:000> !py scripts/findroots 2 System.Decimal[]
     
     Scanning for rooted objects in Gen=2 for type=System.Decimal[]
