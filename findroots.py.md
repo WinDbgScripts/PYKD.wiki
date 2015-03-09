@@ -1,6 +1,6 @@
 #findroots.py
 
-**Description**: findroots.py uses !mroot from the sosex extension to find all objects specified by the generation and Object Type Name that still have a root associated to them.  You can alternatively specify a specific size to match against to filter down the result sets.
+**Description**: findroots.py uses !mroot from the sosex extension to find all objects specified by the generation and Object Type Name that still have a root associated to them.  You can alternatively specify a specific size to match which will filter down your result sets.
 
 ##usage: findroots.py [-h] [--size SIZE] [--verbose] _generation typename_
 
