@@ -4,8 +4,8 @@
 
 ##usage: findroots.py [-h] [--size SIZE] [--verbose] generation typename
 
-generation = which .net heap do you want to search for rooted objects in
-typename = .net Object types that are still rooted you want results for.
+    generation = which .net heap do you want to search for rooted objects in
+    typename = .net Object types that are still rooted you want results for.
 
 **Example**:
     0:000> !py scripts/findroots 2 System.Decimal[]
