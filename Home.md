@@ -1,0 +1,3 @@
+Welcome to the PYKD wiki!
+
+This is my collection of helpful windbg scripts using the python windbg extension.  I have found in the past that the for and foreach loops in windbg dont always give you all the parsing and filtering capabilities other scripting languages can.  Like the use of Regular Expressions, and creating custom parsing paths easily on results returned by the debugger and extensions.  Combining dml(debugger markup language),pykd, and python in this case makes it extremely easy to create custom handlers and parsers for windbg, automating many of the mundane repetitive tasks many of us have done in the past.
