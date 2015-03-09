@@ -2,7 +2,7 @@
 
 **Description**: findroots.py uses !mroot from the sosex extension to find all objects specified by the generation and Object Type Name that still have a root associated to them.  You can alternatively specify a specific size to match against to filter down the result sets.
 
-##usage: findroots.py [-h] [--size SIZE] [--verbose] generation typename
+##usage: findroots.py [-h] [--size SIZE] [--verbose] _generation typename_
 
     generation = Which .net heap do you want to search for the rooted objects
     typename = .NET Object type that you wish to search for being rooted
