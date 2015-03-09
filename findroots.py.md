@@ -8,13 +8,13 @@ generation = which .net heap do you want to search for rooted objects in
 typename = .net Object types that are still rooted you want results for.
 
 **Example**:
-`0:000> !py scripts/findroots 2 System.Decimal[]
+    0:000> !py scripts/findroots 2 System.Decimal[]
 
-Scanning for rooted objects in Gen=2 for type=System.Decimal[]
-Root found at: 000000794865fde0 having size of 32792
-AppDomain 00000079470ad4e0: GCHandle(Pinned) @ 0000007d92f819f8
-0000007d475238b8[System.Object[]]
-0000007a4755de78[System.Collections.Concurrent.ConcurrentDictionary`2[[System.String, mscorlib],[DowJones.Performance.PerformanceMeasurementGroup, DowJones.Performance]]]
+    Scanning for rooted objects in Gen=2 for type=System.Decimal[]
+    Root found at: 000000794865fde0 having size of 32792
+    AppDomain 00000079470ad4e0: GCHandle(Pinned) @ 0000007d92f819f8
+    0000007d475238b8[System.Object[]]
+    0000007a4755de78[System.Collections.Concurrent.ConcurrentDictionary`2[[System.String, mscorlib],[DowJones.Performance.PerformanceMeasurementGroup, DowJones.Performance]]]
 0000007cc7e91000[System.Collections.Concurrent.ConcurrentDictionary`2+Tables[[System.String, mscorlib],[DowJones.Performance.PerformanceMeasurementGroup, DowJones.Performance]]]
 0000007cc7e90530[System.Collections.Concurrent.ConcurrentDictionary`2+Node[[System.String, mscorlib],[DowJones.Performance.PerformanceMeasurementGroup, DowJones.Performance]][]]
 0000007cc7e90df0[System.Collections.Concurrent.ConcurrentDictionary`2+Node[[System.String, mscorlib],[DowJones.Performance.PerformanceMeasurementGroup, DowJones.Performance]]]
@@ -22,4 +22,3 @@ AppDomain 00000079470ad4e0: GCHandle(Pinned) @ 0000007d92f819f8
 00000079c8127dc8[DowJones.Core.SlidingWindows.SlidingWindowMean`1[[System.Decimal, mscorlib]]]
 00000079c8127e00[System.Collections.Generic.Queue`1[[System.Decimal, mscorlib]]]
 000000794865fde0[System.Decimal[]]
-`
